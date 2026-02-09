@@ -1,0 +1,119 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UVZ - Serviços de Saúde Pública</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><i class="fas fa-shield-virus"></i> UVZ - Unidade de Vigilância em Zoonoses</h1>
+            <p>Serviços gratuitos de prevenção e controle de doenças</p>
+        </div>
+    </header>
+
+    <nav class="menu-principal">
+        <div class="container">
+            <a href="#servicos"><i class="fas fa-list"></i> Serviços</a>
+            <a href="#locais"><i class="fas fa-map-marker-alt"></i> Postos de Atendimento</a>
+            <a href="#informacoes"><i class="fas fa-info-circle"></i> Informações</a>
+            <a href="#contato"><i class="fas fa-phone"></i> Contato</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section class="destaque">
+            <div class="destaque-conteudo">
+                <h2>Proteja sua família e seus animais</h2>
+                <p>A UVZ oferece serviços gratuitos de prevenção contra doenças transmitidas por animais. Confira abaixo os serviços disponíveis.</p>
+                <a href="#servicos" class="btn-destaque">Ver Serviços <i class="fas fa-arrow-down"></i></a>
+            </div>
+            <div class="destaque-imagem">
+                <i class="fas fa-heartbeat"></i>
+            </div>
+        </section>
+
+        <div class="filtros" id="filtros">
+            <input type="text" id="busca" placeholder="Buscar serviço...">
+            <select id="categoria">
+                <option value="todos">Todas as categorias</option>
+                <option value="vacinas">Vacinação</option>
+                <option value="controle">Controle de Vetores</option>
+                <option value="exames">Exames</option>
+                <option value="orientacao">Orientação</option>
+            </select>
+        </div>
+
+        <section class="servicos" id="servicos">
+            <h2><i class="fas fa-hand-holding-medical"></i> Serviços Ofertados</h2>
+            <div class="servicos-container" id="servicosContainer">
+                <!-- Cards serão gerados pelo JavaScript -->
+            </div>
+        </section>
+
+        <section class="locais" id="locais">
+            <h2><i class="fas fa-map-marked-alt"></i> Postos de Atendimento</h2>
+            <div class="locais-container">
+                <div class="card-local">
+                    <h3>UVZ Centro</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Rua da Saúde, 123 - Centro</p>
+                    <p><i class="fas fa-clock"></i> Segunda a sexta, 8h às 17h</p>
+                    <p><i class="fas fa-phone"></i> (11) 3456-7890</p>
+                </div>
+                <div class="card-local">
+                    <h3>UVZ Zona Norte</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. das Palmeiras, 456</p>
+                    <p><i class="fas fa-clock"></i> Terça a sábado, 9h às 16h</p>
+                    <p><i class="fas fa-phone"></i> (11) 3456-7891</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="informacoes" id="informacoes">
+            <h2><i class="fas fa-book-medical"></i> Informações Importantes</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <i class="fas fa-dog"></i>
+                    <h3>Para Cães</h3>
+                    <p>Traga a carteirinha de vacinação. Cães devem estar com coleira e guia.</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-cat"></i>
+                    <h3>Para Gatos</h3>
+                    <p>Gatos devem ser transportados em caixas de transporte adequadas.</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-file-alt"></i>
+                    <h3>Documentos</h3>
+                    <p>Leve documento com foto e comprovante de residência.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contato" id="contato">
+            <h2><i class="fas fa-comments"></i> Fale Conosco</h2>
+            <div class="contato-container">
+                <div class="contato-info">
+                    <p><i class="fas fa-phone"></i> <strong>Telefone:</strong> 136 (Disque Saúde)</p>
+                    <p><i class="fas fa-envelope"></i> <strong>E-mail:</strong> uvz@municipio.gov.br</p>
+                    <p><i class="fas fa-globe"></i> <strong>Site oficial:</strong> www.municipio.gov.br/uvz</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>© 2024 UVZ - Unidade de Vigilância em Zoonoses. Serviço público gratuito.</p>
+            <p>Atualizado em: <span id="dataAtualizacao">--/--/----</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
